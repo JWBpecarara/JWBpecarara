@@ -56,5 +56,5 @@ Atualmente estudando **Azure (AZ-900)**, **TDD com xUnit**, **DDD** e **microsse
 ---
 
 <div align="center">
-  <sub>Aberto a oportunidades remotas em .NET · C# · ASP.NET Core · Vue.js</sub>
+  <sub>Aberto a oportunidades em .NET · C# · ASP.NET Core · Vue.js</sub>
 </div>

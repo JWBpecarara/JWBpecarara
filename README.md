@@ -7,7 +7,7 @@ Trabalho desde 2023 com **C# / ASP.NET Core / Vue.js** em sistemas reais: ERPs, 
 
 Atualmente estudando **Azure (AZ-900)**, **TDD com xUnit**, **DDD** e **microsserviços com RabbitMQ**.
 
-**Disponível para oportunidades remotas como Desenvolvedor .NET (Back-end / Full Stack).**
+**Disponível para oportunidades como Desenvolvedor .NET (Back-end / Full Stack).**
 
 ---
 
